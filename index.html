@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veille</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f2f2f2;
+        }
+
+        header {
+            background: #2d3748;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* ---- GRILLE DES CARTES ---- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        /* ---- UNE CARTE ---- */
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        h3 {
+            margin-top: 10px;
+            color: #333;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Veille Technologique de l'Electricité au super ordinateur</h1>
+</header>
+
+<!-- ==== CARTES ==== -->
+<div class="grid">
+
+    <div class="card">
+        <h3>L'Électricité</h3>
+        <p>L'électricité est le phénomène lié au déplacement de charges électriques. Sa maîtrise, depuis la pile de Volta jusqu'au courant alternatif de Tesla, a permis toutes les révolutions technologiques modernes.</p>
+
+        <h3>A quoi ça a servi ?</h3>
+        <p>Elle permet l'éclairage, l'industrie, la communication (télégraphe, téléphone, radio), et constitue la base des technologies numériques.</p>
+    </div>
+
+    <div class="card">
+        <h3>L'Ordinateur</h3>
+        <p>Un ordinateur exécute automatiquement des opérations logiques selon un programme. Les premiers (ENIAC) étaient énormes avant la miniaturisation grâce aux transistors et circuits intégrés.</p>
+
+        <h3>A quoi ça a servi ?</h3>
+        <p>Usages militaires, calcul scientifique, prévisions météo, missions spatiales, administration et aujourd'hui usage quotidien.</p>
+    </div>
+
+    <div class="card">
+        <h3>Les Logiciels & le PC</h3>
+        <p>Un logiciel est un programme permettant à un ordinateur d’effectuer des tâches. L’ère du PC commence avec l’Apple II et l’IBM PC.</p>
+
+        <h3>A quoi ça a servi ?</h3>
+        <p>Bureautique, jeux vidéo, bases de données, design, gestion professionnelle.</p>
+    </div>
+
+    <div class="card">
+        <h3>Internet</h3>
+        <p>Internet est un réseau mondial d’ordinateurs utilisant les protocoles TCP/IP. Le Web (1991) l'a rendu public.</p>
+
+        <h3>A quoi ça a servi ?</h3>
+        <p>Communication, commerce, streaming, moteurs de recherche, encyclopédies collaboratives.</p>
+    </div>
+
+    <div class="card">
+        <h3>Le Smartphone</h3>
+        <p>Le smartphone combine téléphone, GPS, appareil photo, Internet. L'iPhone (2007) lance l’ère moderne du mobile.</p>
+
+        <h3>A quoi ça a servi ?</h3>
+        <p>Applications, réseaux sociaux, navigation, services à la demande, inclusion numérique.</p>
+    </div>
+
+    <div class="card">
+        <h3>L'Intelligence Artificielle</h3>
+        <p>L’IA regroupe les techniques permettant aux machines d'accomplir des tâches humaines : vision, langue, stratégie, créativité.</p>
+
+        <h3>A quoi ça sert ?</h3>
+        <p>Médecine, finance, transport, création, recommandation, traduction, assistants vocaux.</p>
+    </div>
+
+    <div class="card">
+        <h3>Le Super-Ordinateur</h3>
+        <p>Machine d’une puissance exceptionnelle, capable d’effectuer des millions de milliards d’opérations par seconde.</p>
+
+        <h3>A quoi ça sert ?</h3>
+        <p>Climat, physique, astrophysique, découverte de médicaments, entraînement des IA.</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 - Veille Technologique
+</footer>
+
+</body>
+</html>
